@@ -10,12 +10,12 @@ This roadmap provides a structured path to go from zero to proficient in Large L
 
 | Day | Topic | Focus Areas | Resources |
 |:---:|:---|:---|:---|
-| 1 | **What are LLMs?** | intuition, capabilities, limitations | [Guide](01-theory-foundations/01-what-are-llms.md) |
-| 2 | **NLP Basics** | tokenization, embeddings, attention | [Guide](01-theory-foundations/02-nlp-basics.md) |
-| 3 | **LLM Architectures** | GPT, BERT, T5 differences | [Guide](01-theory-foundations/03-llm-architectures.md) |
-| 4 | **Key Terminologies** | parameters, fine-tuning, hallucination | [Guide](01-theory-foundations/04-key-terminologies.md) |
+| 1 | **What are LLMs?** | intuition, capabilities, limitations | [Guide](01-theory-foundations/01-what-are-llms/01-what-are-llms.md) |
+| 2 | **NLP Basics** | tokenization, embeddings, attention | [Guide](01-theory-foundations/02-nlp-basics/02-nlp-basics.md) |
+| 3 | **LLM Architectures** | GPT, BERT, T5 differences | [Guide](01-theory-foundations/03-llm-architectures/03-llm-architectures.md) |
+| 4 | **Key Terminologies** | parameters, fine-tuning, hallucination | [Guide](01-theory-foundations/04-key-terminologies/04-key-terminologies.md) |
 | 5 | **Paper Summaries** | "Attention Is All You Need" | [Guide](01-theory-foundations/05-paper-summaries/) |
-| 6 | **Visual Explanations** | videos, interactive tools | [Guide](01-theory-foundations/06-visual-explanations.md) |
+| 6 | **Visual Explanations** | videos, interactive tools | [Guide](01-theory-foundations/06-visual-explanations/06-visual-explanations.md) |
 | 7 | **Quiz Yourself** | flashcards, concept recall | [Quiz](quizzes/weekly-quizzes/week-1.md) |
 | 8 | **Summarize Knowledge** | blog post, personal notes | [Template](06-reflection-next-steps/learning-journal.md) |
 
@@ -25,10 +25,10 @@ This roadmap provides a structured path to go from zero to proficient in Large L
 
 | Day | Topic | Focus Areas | Resources |
 |:---:|:---|:---|:---|
-| 9 | **Prompting Basics** | instructions, role-playing, formatting | [Guide](02-prompt-engineering/09-prompting-basics.md) |
-| 10 | **Prompting Frameworks** | CRISPE, RTF, Chain-of-Thought | [Guide](02-prompt-engineering/10-prompting-frameworks.md) |
+| 9 | **Prompting Basics** | instructions, role-playing, formatting | [Guide](02-prompt-engineering/09-prompting-basics/09-prompting-basics.md) |
+| 10 | **Prompting Frameworks** | CRISPE, RTF, Chain-of-Thought | [Guide](02-prompt-engineering/10-prompting-frameworks/10-prompting-frameworks.md) |
 | 11 | **Explore Tools** | PromptHero, FlowGPT, PromptPerfect | [Guides](02-prompt-engineering/11-prompt-tools/) |
-| 12 | **Build Prompt Library** | documentation, organization | [Template](02-prompt-engineering/12-prompt-library.md) |
+| 12 | **Build Prompt Library** | documentation, organization | [Template](02-prompt-engineering/12-prompt-library/12-prompt-library.md) |
 | 13 | **Experiment with Use Cases** | summarization, translation, coding | [Exercises](02-prompt-engineering/exercises/) |
 | 14 | **Refine Your Prompts** | iteration, specificity, constraints | [Exercises](02-prompt-engineering/exercises/) |
 | 15 | **Explore Limitations** | jailbreaking, bias, hallucinations | [Exercises](02-prompt-engineering/exercises/) |
@@ -109,6 +109,6 @@ Use these tools to track your progress:
 
 ---
 
-**Ready to begin?** Start with [Day 1: What are LLMs?](01-theory-foundations/01-what-are-llms.md)
+**Ready to begin?** Start with [Day 1: What are LLMs?](01-theory-foundations/01-what-are-llms/01-what-are-llms.md)
 
 *Remember: This is a marathon, not a sprint. Consistent daily practice beats intensive cramming!*

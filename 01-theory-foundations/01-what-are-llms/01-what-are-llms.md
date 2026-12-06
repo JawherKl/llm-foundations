@@ -65,5 +65,5 @@ print(" ".join(output))
 
 ---
 
-**Next Up:** ➡️ **[NLP Basics: Tokenization, Embeddings, and Attention](./02-nlp-basics.md)**
+**Next Up:** ➡️ **[NLP Basics: Tokenization, Embeddings, and Attention](../02-nlp-basics/02-nlp-basics.md)**
 > To understand how this prediction is actually implemented, we need to learn about the fundamental building blocks: how words become numbers, and how models understand their relationships.

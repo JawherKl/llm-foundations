@@ -53,5 +53,5 @@ This is the most important concept. The **Attention Mechanism** allows a model t
 
 ---
 
-**Next Up:** ➡️ **[LLM Architectures: GPT, BERT, and T5](./03-llm-architectures.md)**
+**Next Up:** ➡️ **[LLM Architectures: GPT, BERT, and T5](../03-llm-architectures/03-llm-architectures.md)**
 > Now that we know the basic components, let's see how they are arranged into different model architectures, each with unique strengths.

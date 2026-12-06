@@ -25,10 +25,10 @@ This section is a mix of learning concepts and hands-on practice. The recommende
 
 | File | Topic | Description |
 | :--- | :--- | :--- |
-| [`09-prompting-basics.md`](./09-prompting-basics.md) | **Prompting Basics** | Instructions, role-playing, and the principles of clear communication. |
-| [`10-prompting-frameworks.md`](./10-prompting-frameworks.md) | **Prompting Frameworks** | Structured templates (e.g., CRISPE, RTF) for complex tasks. |
+| [`09-prompting-basics.md`](./09-prompting-basics/09-prompting-basics.md) | **Prompting Basics** | Instructions, role-playing, and the principles of clear communication. |
+| [`10-prompting-frameworks.md`](./10-prompting-frameworks/10-prompting-frameworks.md) | **Prompting Frameworks** | Structured templates (e.g., CRISPE, RTF) for complex tasks. |
 | [`11-prompt-tools/`](./11-prompt-tools/) | **Explore Tools** | Guides for using platforms like PromptHero and PromptPerfect. |
-| [`12-prompt-library.md`](./12-prompt-library.md) | **Build a Prompt Library** | A template for documenting and organizing your best prompts. |
+| [`12-prompt-library.md`](./12-prompt-library/12-prompt-library.md) | **Build a Prompt Library** | A template for documenting and organizing your best prompts. |
 | [`exercises/`](./exercises/) | **Practice Exercises** | Hands-on exercises for `13-use-cases`, `14-refinement`, `15-limitations`, and `16-analysis`. |
 
 ## 🛠️ The Prompt Engineer's Mindset
@@ -62,4 +62,4 @@ After completing this section, you should be able to:
 
 ---
 
-**Ready to become a prompt whisperer?** ➡️ Begin with the **[Prompting Basics](./09-prompting-basics.md)**
+**Ready to become a prompt whisperer?** ➡️ Begin with the **[Prompting Basics](./09-prompting-basics/09-prompting-basics.md)**

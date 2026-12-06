@@ -52,5 +52,5 @@ The main split is between **Autoencoding**, **Autoregressive**, and **Sequence-t
 
 ---
 
-**Next Up:** ➡️ **[Key Terminologies: Fine-tuning, Hallucination, and More](./04-key-terminologies.md)**
+**Next Up:** ➡️ **[Key Terminologies: Fine-tuning, Hallucination, and More](../04-key-terminologies/04-key-terminologies.md)**
 > To talk about these models effectively, we need to master the common vocabulary of the LLM world.

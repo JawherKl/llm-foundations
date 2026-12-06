@@ -192,5 +192,5 @@ Keep a refinement journal for important prompts:
 
 ---
 
-**Next Step:** ➡️ **[Understanding Model Limitations](./15-model-limitations.md)**
+**Next Step:** ➡️ **[Understanding Model Limitations](../15-model-limitations/15-model-limitations.md)**
 > Now that you know how to refine prompts, learn where even the best prompts can't overcome fundamental model limitations.

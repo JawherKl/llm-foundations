@@ -134,4 +134,4 @@ Review this authentication code for security vulnerabilities: [code]
 
 ---
 
-**Next Section:** ➡️ **[Prompt Refinement](../14-prompt-refinement.md)**
+**Next Section:** ➡️ **[Prompt Refinement](../14-prompt-refinement/14-prompt-refinement.md)**
