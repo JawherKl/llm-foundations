@@ -20,9 +20,9 @@ This section is heavily focused on hands-on coding. The recommended path is to l
 | [`17-llm-apis/`](./17-llm-apis/) | **Learn LLM APIs** | Guides for OpenAI, Anthropic, and Cohere APIs with code examples. |
 | [`18-simple-apps/`](./18-simple-apps/) | **Build Simple Apps** | Starter code and tutorials for building chatbots, assistants, and other demos. |
 | [`13-use-cases/`](./13-use-cases/) | **Use Case Explorations** | Deep dives into practical applications like summarization, translation, and coding. |
-| [`14-prompt-refinement.md`](./14-prompt-refinement.md) | **Prompt Refinement** | Techniques for iteratively improving your prompts for better results. |
-| [`15-model-limitations.md`](./15-model-limitations.md) | **Model Limitations** | Understanding where and why models fail. |
-| [`16-response-analysis.md`](./16-response-analysis.md) | **Response Analysis** | How to critically evaluate and compare LLM outputs. |
+| [`14-prompt-refinement.md`](./14-prompt-refinement/14-prompt-refinement.md) | **Prompt Refinement** | Techniques for iteratively improving your prompts for better results. |
+| [`15-model-limitations.md`](./15-model-limitations/15-model-limitations.md) | **Model Limitations** | Understanding where and why models fail. |
+| [`16-response-analysis.md`](./16-response-analysis/16-response-analysis.md) | **Response Analysis** | How to critically evaluate and compare LLM outputs. |
 
 ## 🛠️ Your Development Setup
 

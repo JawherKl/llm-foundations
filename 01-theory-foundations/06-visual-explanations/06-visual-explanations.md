@@ -67,5 +67,4 @@ Theory and math are essential, but sometimes you need to *see* it to truly get i
 3.  **Try** the interactive tools to solidify the concept.
 4.  **Return** to the text description; it will make much more sense.
 
-**Next Up:** You've consumed a lot of information! It's time to **Quiz Yourself** to see what stuck.
-> Pro Tip: The next step in the roadmap is to test your knowledge. Use the resources here to help you answer any questions you struggle with!
+**Next Up:** You've consumed a lot of information! It's time to **[Quiz Yourself]((../07-quiz-yourself/07-quiz-yourself.md))** to see what stuck.

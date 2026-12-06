@@ -106,5 +106,5 @@ Copy each prompt into your LLM of choice and observe how the output improves wit
 
 ---
 
-**Next Up:** ➡️ **[Prompting Frameworks: Structured Approaches for Complex Tasks](./10-prompting-frameworks.md)**
+**Next Up:** ➡️ **[Prompting Frameworks: Structured Approaches for Complex Tasks](../10-prompting-frameworks/10-prompting-frameworks.md)**
 > Now that you know the basics, let's learn structured frameworks used by experts to solve complex problems.

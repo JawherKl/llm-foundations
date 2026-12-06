@@ -23,12 +23,12 @@ Each concept has its own dedicated readme file. It is highly recommended you go 
 
 | File | Topic | Description |
 | :--- | :--- | :--- |
-| [`01-what-are-llms.md`](./01-what-are-llms.md) | **What are LLMs?** | A high-level overview of how LLMs work and why they represent a paradigm shift. |
-| [`02-nlp-basics.md`](./02-nlp-basics.md) | **NLP Basics** | The fundamental pillars: tokenization, word embeddings, and the attention mechanism. |
-| [`03-llm-architectures.md`](./03-llm-architectures.md) | **LLM Architectures** | A comparison of Transformer-based architectures (Encoder vs. Decoder). |
-| [`04-key-terminologies.md`](./04-key-terminologies.md) | **Key Terminologies** | A glossary of essential terms like parameters, fine-tuning, and hallucination. |
+| [`01-what-are-llms.md`](./01-what-are-llms/01-what-are-llms.md) | **What are LLMs?** | A high-level overview of how LLMs work and why they represent a paradigm shift. |
+| [`02-nlp-basics.md`](./02-nlp-basics/02-nlp-basics.md) | **NLP Basics** | The fundamental pillars: tokenization, word embeddings, and the attention mechanism. |
+| [`03-llm-architectures.md`](./03-llm-architectures/03-llm-architectures.md) | **LLM Architectures** | A comparison of Transformer-based architectures (Encoder vs. Decoder). |
+| [`04-key-terminologies.md`](./04-key-terminologies/04-key-terminologies.md) | **Key Terminologies** | A glossary of essential terms like parameters, fine-tuning, and hallucination. |
 | [`05-paper-summaries/`](./05-paper-summaries/) | **Paper Summaries** | Directory containing simplified breakdowns of influential academic papers. |
-| [`06-visual-explanations.md`](./06-visual-explanations.md) | **Visual Explanations** | A curated list of the best videos and visual resources for these concepts. |
+| [`06-visual-explanations.md`](./06-visual-explanations/06-visual-explanations.md) | **Visual Explanations** | A curated list of the best videos and visual resources for these concepts. |
 
 ## 🛠️ Mindset for Success
 
@@ -50,4 +50,4 @@ After completing this section, you should be able to:
 
 ---
 
-**Ready to begin?** ➡️ Begin with **[What are LLMs?](./01-what-are-llms.md)**
+**Ready to begin?** ➡️ Begin with **[What are LLMs?](./01-what-are-llms/01-what-are-llms.md)**

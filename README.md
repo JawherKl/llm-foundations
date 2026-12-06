@@ -98,7 +98,7 @@ To make the most of this curriculum, you'll want to be familiar with these core 
 4. **Assess Your Knowledge**: Use the quizzes to validate your understanding
 
 ### For the Project-Focused Learner
-1. **Skim the Theory**: Review `01-theory-foundations/04-key-terminologies.md`
+1. **Skim the Theory**: Review `01-theory-foundations/04-key-terminologies/04-key-terminologies.md`
 2. **Master Prompting**: Study `02-prompt-engineering/` thoroughly
 3. **Pick a Project**: Choose a project from `05-build-projects/project-ideas.md`
 4. **Learn as You Build**: Reference specific sections as needed for your project

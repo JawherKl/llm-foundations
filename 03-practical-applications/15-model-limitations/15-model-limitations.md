@@ -162,5 +162,5 @@ Before deploying any LLM application, ask:
 
 ---
 
-**Next Step:** ➡️ **[Response Analysis](./16-response-analysis.md)**
+**Next Step:** ➡️ **[Response Analysis](../16-response-analysis/16-response-analysis.md)**
 > Now that you understand model limitations, learn how to systematically analyze and evaluate LLM outputs to identify these failure patterns.
